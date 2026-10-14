@@ -3,6 +3,7 @@ A repository with Apple ecosystem softwares (open-source if it's possible), you 
 
 - [AirDrop](#airdrop)
 - [AirPlay](#airplay)
+- [AirPods](#airpods)
 - [Apple Music](#apple-music)
 - [Apple Protocol](#apple-protocol)
 - [Apple tools](#apple-tools)
@@ -13,6 +14,16 @@ A repository with Apple ecosystem softwares (open-source if it's possible), you 
 - [Other](#other)
 
 ## AirDrop
+
+### omdrop-owl :
+
+**Platform :** GNU/Linux systems
+
+**Description :** AirDrop for non-apple devices
+
+**License :** Open-source (unknown)
+
+**Link :** https://github.com/t4t5/omdrop-owl
 
 ### LANDrop :
 
@@ -187,6 +198,16 @@ Free, open source, cross-platform.
 
 **Link :** https://github.com/antimof/UxPlay
 
+### UxPlay-Web :
+
+**Platform :** Docker
+
+**Description :** UxPlay runnig in a Docker Container accessible via Webinterface 
+
+**License :** Open-source (unknown)
+
+**Link :** https://github.com/JohannVR/UxPlay-Web
+
 ### UxPlayerAirServer :
 
 **Platform :** Microsoft Windows
@@ -206,6 +227,48 @@ Free, open source, cross-platform.
 **License :** Proprietary
 
 **Link :** https://www.microsoft.com/store/productId/9P8CGJJV7T2C
+
+### PhairPlay :
+
+**Platform :** Android and Android TV
+
+**Description :** PhairPlay is a free, open-source and add-free AirPlay 2 / Miracast / Google Clast receiver.
+
+**License :** Open-source (unknown)
+
+**Link :** https://github.com/mazer666/PhairPlay
+
+## AirPods
+
+### LibrePods :
+
+**Platform :** Android, GNU/Linux
+
+**Description :** AirPods libreated from Apple's ecosystem.
+
+**License :** AGPLv3
+
+**Link :** https://github.com/kavishdevar/librepods
+
+### MagicPods :
+
+**Platform :** Microsoft Windows (Microsoft Store)
+
+**Description :** The MagicPods introduce the IOS experience of AirPods to Windows.
+
+**License :** Proprietary
+
+**Link :** https://www.microsoft.com/store/productId/9P6SKKFKSHKM
+
+### Budslink :  
+
+**Platform :** GNU/Linux systems via FlatPak
+
+**Description :** BudsLink is an application that provides battery monitoring and feature control for supported Bluetooth wearable audio devices, including AirPods, Beats, Sony, Samsung Galaxy Buds, Nothing/CMF, Bose, Redmi, Xiaomi and Sennheiser 
+
+**License :** AGPLv3
+
+**Link :** https://github.com/maniacx/BudsLink |   https://maniacx.github.io/BudsLink/
 
 ## Apple Music
 
@@ -300,6 +363,16 @@ Free, open source, cross-platform.
 **License :** GPL-3.0 license
 
 **Link :** https://github.com/Dadoum/Sideloader
+
+### AirPort Utility :
+
+**Platform :** GNU/Linux, macOS, Microsoft Windows
+
+**Description :** Re-creation of Apple's AirPort Utility for macOS 27 and newer
+
+**License :** MIT license
+
+**Link :** https://github.com/jackhumphries/airport-utility
 
 ## HomeKit
 
@@ -437,26 +510,6 @@ Free, open source, cross-platform.
 
 **Link :** https://www.microsoft.com/store/productId/9N9DTZ97WN9V
 
-### LibrePods :
-
-**Platform :** Android, GNU/Linux
-
-**Description :** AirPods libreated from Apple's ecosystem.
-
-**License :** AGPLv3
-
-**Link :** https://github.com/kavishdevar/librepods
-
-### MagicPods :
-
-**Platform :** Microsoft Windows (Microsoft Store)
-
-**Description :** The MagicPods introduce the IOS experience of AirPods to Windows.
-
-**License :** Proprietary
-
-**Link :** https://www.microsoft.com/store/productId/9P6SKKFKSHKM
-
 ### TimeWall :
 
 **Platform :** GNU/Linux
@@ -476,3 +529,13 @@ Free, open source, cross-platform.
 **License :** Unlicense
 
 **Link :** https://github.com/mrdotx/superdrive/
+
+### TimeCapsuleSMB:
+
+**Platform :** macOS
+
+**Description :** Hacking the Apple AirPort Time Capsule to run modern Samba
+
+**License :** GNU/GPLv3
+
+**Link :** https://github.com/jamesyc/TimeCapsuleSMB/
