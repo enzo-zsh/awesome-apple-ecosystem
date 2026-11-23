@@ -468,6 +468,26 @@ Free, open source, cross-platform.
 
 **Link :** https://pearos.xyz
 
+### PureDarwin :
+
+**Platform :** XNU/Darwin
+
+**Description :** PureDarwin is a community project that turns Apple's Darwin releases into a standalone, bootable operating system. We write the missing pieces ourselves: the bootloader, drivers, init and a desktop. PureDarwin is its own system. It is no macOS clone, and it is not affiliated with or endorsed by Apple. There are no proprietary Apple binaries in our images.
+
+**License :** Multiple licenses
+
+**Link :** https://puredarwin.org  /  https://github.com/PureDarwin/PureDarwin
+
+### CutefishOS :
+
+**Platform :** GNU/Linux
+
+**Description :** Cutefish is a Linux distribution for people at home on a Mac. Its desktop is entirely its own, from the compositor to the apps, and it is designed to look and feel the way your habits expect.
+
+**License :** Multiple licenses
+
+**Link :** https://cutefish.org  /  https://github.com/orgs/cutefishos/repositories
+
 ## Other
 
 ### AirPodsDesktop :
