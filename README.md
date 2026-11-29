@@ -56,6 +56,16 @@ Free, open source, cross-platform.
 
 **Link :** https://github.com/grishka/NearDrop
 
+### Off Grid Sync (EasyShare) :
+
+**Platform :** Android, macOS
+
+**Description :** Private file and text sharing between Android and macOS over your local network. No cloud, no account. Work in progress, iOS and Windows planned.
+
+**License :** GNU/AGPLv3
+
+**Link :** https://github.com/off-grid-ai/OGAS
+
 ### Opendrop :
 
 **Platform :** Unknown
