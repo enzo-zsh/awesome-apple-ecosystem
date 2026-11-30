@@ -7,6 +7,7 @@ A repository with Apple ecosystem softwares (open-source if it's possible), you 
 - [Apple Music](#apple-music)
 - [Apple Protocol](#apple-protocol)
 - [Apple tools](#apple-tools)
+- [Desktop and Shell](#desktop-and-shell)
 - [HomeKit](#homekit)
 - [iCloud suite](#icloud-suite)
 - [iMessage](#imessage)
@@ -384,6 +385,38 @@ Free, open source, cross-platform.
 
 **Link :** https://github.com/jackhumphries/airport-utility
 
+## Desktop and Shell
+
+### Gershwin Desktop Environment :
+
+**Platform :** GNU/Linux, UNIX
+
+**Description :** Desktop Environment based on GNUstep welcoming to switchers
+
+**License :** BSD-2-Clause.
+
+**Link :** https://github.com/gershwin-desktop
+
+### MacDock :
+
+**Platform :** Microsoft Windows
+
+**Description :** macOS-style dock and desktop shell for Windows 11: dock, menu bar, Mission Control, Launchpad, Spotlight, written in C# (WinForms) 
+
+**License :** Unknown (but it's open-source)
+
+**Link :** https://github.com/gadgetcue/MacDock
+
+### MacDock :
+
+**Platform :** Microsoft Windows
+
+**Description :** A macOS-style dock and menu bar for Windows 11, written from scratch in Rust on plain Win32
+
+**License :** MIT
+
+**Link :** https://github.com/GodrezJr2/MacDock
+
 ## HomeKit
 
 ### ESP-32 HomeKit :
@@ -497,6 +530,46 @@ Free, open source, cross-platform.
 **License :** Multiple licenses
 
 **Link :** https://cutefish.org  /  https://github.com/orgs/cutefishos/repositories
+
+### Darling :
+
+**Platform :** GNU/Linux
+
+**Description :** Darwin/macOS emulation layer for Linux
+
+**License :** GPL-3.0 license
+
+**Link :** https://www.darlinghq.org  /  https://github.com/darlinghq/darling
+
+### NextBSD :
+
+**Platform :** BSD
+
+**Description :** NextBSD brings Mach and BSD together as an open system for today’s devices. It comes in two forms: a desktop appliance, and a home server appliance. NextBSD can also be extended by third parties into a more typical distribution, the way Gershwin on NextBSD does, and at least one more desktop option may arrive in the near future.
+
+**License :** BSD-2-Clause license
+
+**Link :**  https://www.nextbsd.org /  https://github.com/nextbsd/nextbsd
+
+### UniXNU :
+
+**Platform :** XNU/Darwin
+
+**Description :** Run iOS and macOS on non-Apple ARM64 hardware through UEFI.
+
+**License :** BSD-2-Clause-Patent
+
+**Link :** https://github.com/UniXNU/UniXNU  /  https://unixnu.com
+
+### xnulinux :
+
+**Platform :** GNU/Linux
+
+**Description :** Run macOS userspace on Linux by loading the macOS kernel into it.
+
+**License :** Multiple
+
+**Link :** https://github.com/AFK-surf/xnulinux
 
 ## Other
 
