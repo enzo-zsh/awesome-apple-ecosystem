@@ -375,6 +375,16 @@ Free, open source, cross-platform.
 
 **Link :** https://github.com/Dadoum/Sideloader
 
+### IPA Inspector :
+
+**Platform :** Web (any modern browser)
+
+**Description :** Browser-only reader for an IPA's Info.plist (app name, bundle ID, version, minimum iOS) and Mach-O header (FairPlay encryption, architectures). Reads just the ZIP directory and the head of each entry it needs, so the file never leaves the device. Static check only: it does not validate signatures or entitlements.
+
+**License :** MIT
+
+**Link :** https://github.com/IPAFuse/ipa-inspector
+
 ### AirPort Utility :
 
 **Platform :** GNU/Linux, macOS, Microsoft Windows
