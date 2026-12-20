@@ -397,6 +397,16 @@ Free, open source, cross-platform.
 
 ## Desktop and Shell
 
+### Cuarzo :
+
+**Platform :** GNU/Linux
+
+**Description :** Cuarzo brings the look and feel of macOS to Linux: a global menu bar, a dock, Exposé, Launchpad, a Control Center and a family of apps that work the way you expect. It's a complete desktop built from the ground up, with its own Wayland compositor and C++ toolkit.
+
+**License :** GNU/LGPL 2.1
+
+**Link :** https://cuarzosoftware.github.io/CuarzoSoftware/
+
 ### Gershwin Desktop Environment :
 
 **Platform :** GNU/Linux, UNIX
@@ -406,6 +416,16 @@ Free, open source, cross-platform.
 **License :** BSD-2-Clause.
 
 **Link :** https://github.com/gershwin-desktop
+
+### Lerp :
+
+**Platform :** Microsoft Windows
+
+**Description :** A Wayland desktop built on Hyprland (hyprlerp) and Quickshell (quicklerp). Includes a menu bar, dock, Control Center, Spotlight, notifications, desktop icons, a standalone Settings app, an isolated lock screen (LerpLock), a greetd greeter, and compositor-side title bars, genie minimize, and Liquid Glass (hyprlerp).
+
+**License :** GPL-3.0 license
+
+**Link :** https://github.com/thelerp/lerp
 
 ### MacDock :
 
@@ -426,6 +446,36 @@ Free, open source, cross-platform.
 **License :** MIT
 
 **Link :** https://github.com/GodrezJr2/MacDock
+
+### MacShell :
+
+**Platform :** GNU/Linux
+
+**Description :** A macOS Tahoe–style menu bar + Dock for Hyprland, built on Quickshell, with a real-time Liquid Glass refraction shader, and a lock screen, MacLock.
+
+**License :** MIT license
+
+**Link :** https://github.com/0-ss/MacShell
+
+### PearUI :
+
+**Platform :** Microsoft Windows
+
+**Description :** The Mac's menu bar, Dock, instant search, All Apps, Control Center and Stage Manager. Linux's keyboard shortcuts, tiling and shell. All of it running on top of the Windows you already have. Free, open source, and fully reversible.
+
+**License :** MIT license
+
+**Link :** https://github.com/guruswarupa/PearUI
+
+### wacOS :
+
+**Platform :** Microsoft Windows
+
+**Description :** macOS on top of Windows 11: menu bar, Dock, Finder, Spotlight, Control Center and Liquid Glass, in native Rust.
+
+**License :** WacOS Source-Available License
+
+**Link :** https://github.com/renzyxreal/WacOS
 
 ## HomeKit
 
@@ -477,6 +527,26 @@ Free, open source, cross-platform.
 
 **Link :** https://secure-appldnld.apple.com/windows/061-91601-20200323-974a39d0-41fc-4761-b571-318b7d9205ed/iCloudSetup.exe
 
+### iCloud-Keychain-for-Linux :
+
+**Platform :** GNU/Linux
+
+**Description :** Apple Passwords on Linux browser extension (Passwords, TOTP, HideMyEmail)
+
+**License :** MIT license
+
+**Link :** https://github.com/Sank6/iCloud-Keychain-for-Linux
+
+### iCloud-Docker :
+
+**Platform :** Docker
+
+**Description :** Dockerized iCloud Client - make a local copy of your iCloud documents and photos, and keep it automatically up-to-date.
+
+**License :** BSD-3-Clause license
+
+**Link :** https://github.com/mandarons/icloud-docker
+
 ### OSX-Photos :
 
 **Platform :** GNU/Linux, macOS
@@ -496,6 +566,36 @@ Free, open source, cross-platform.
 **License :** Unknown (but it's open-source)
 
 **Link :** https://github.com/boredazfcuk/docker-icloudpd
+
+### PhotoExport :
+
+**Platform :** macOS
+
+**Description :** PhotosExport is a small macOS command-line tool that exports Apple Photos library assets to the filesystem
+
+**License :** MIT License
+
+**Link :** https://github.com/rcarmo/PhotosExport
+
+### Skykeep :
+
+**Platform :** Microsoft Windows, GNU/Linux, Android
+
+**Description :** iCloud on Windows, Linux and Android: Apple Notes, Reminders, Calendar, Contacts, iCloud Drive and Photos as native Rust apps. Free and open source.
+
+**License :** GPL-3.0 license
+
+**Link :** https://github.com/YashwanthKamireddi/Skykeep
+
+### Stach :
+
+**Platform :** macOS
+
+**Description :** Bidirectionally sync Markdown files with Apple Notes.
+
+**License :** GPL-3.0 license
+
+**Link :** https://github.com/shakedlokits/stash
 
 ## iMessage
 
@@ -520,6 +620,16 @@ Free, open source, cross-platform.
 **License :** GNU/GPLv3 and Pear Public Licence
 
 **Link :** https://pearos.xyz
+
+### pearOS BSD :
+
+**Platform :** FreeBSD
+
+**Description :** A Mac-style desktop that runs on FreeBSD — and runs real Mac apps.
+
+**License :** BSD 2-Clause "Simplified" License
+
+**Link :** https://github.com/pearOS-bsd
 
 ### PureDarwin :
 
@@ -560,6 +670,16 @@ Free, open source, cross-platform.
 **License :** BSD-2-Clause license
 
 **Link :**  https://www.nextbsd.org /  https://github.com/nextbsd/nextbsd
+
+### SiliconForest :
+
+**Platform :** XNU/Darwin
+
+**Description :** Darwin/XNU for Apple silicon: boots natively on an M1 MacBook Pro, with a GPU desktop and Mac app support
+
+**License :** MIT license
+
+**Link :**  https://github.com/chriskearney/siliconforest
 
 ### UniXNU :
 
