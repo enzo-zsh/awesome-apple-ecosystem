@@ -1,5 +1,5 @@
 # Awesome Apple ecosystem [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-A repository with Apple ecosystem softwares (open-source if it's possible), you can use on non-Apple devices / operating systems
+A curated catalog of open-source ports (when possible), interoperability tools, and OS experiments bringing Apple's ecosystem beyond Apple hardware. AirDrop, AirPlay, iCloud, HomeKit, sideloading, macOS shells, and Darwin/BSD projects and many more.
 
 - [AirDrop](#airdrop)
 - [AirPlay](#airplay)
