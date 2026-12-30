@@ -26,6 +26,16 @@ A curated catalog of open-source ports (when possible), interoperability tools, 
 
 **Link :** https://github.com/t4t5/omdrop-owl
 
+### file.tc :
+
+**Platform :** Web, iOS, Android, Microsoft Windows, macOS, GNU/Linux
+
+**Description :** AirDrop-like transfer in the browser: scan a QR code with a phone to send files, text and links to any computer, also across different networks. Encrypted, peer-to-peer.
+
+**License :** Proprietary (freemium)
+
+**Link :** https://www.file.tc/
+
 ### LANDrop :
 
 **Platform :** Microsoft Windows, GNU/Linux, macOS, iOS, Android
